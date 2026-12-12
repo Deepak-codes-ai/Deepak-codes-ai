@@ -47,9 +47,9 @@
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Deepak-codes-ai&show_icons=true&theme=radical&hide_border=true" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Deepak-codes-ai&show_icons=true&theme=radical&hide_border=true&cache_seconds=86400" />
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Deepak-codes-ai&layout=compact&theme=radical&hide_border=true&langs_count=8" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Deepak-codes-ai&layout=compact&theme=radical&hide_border=true&langs_count=10&cache_seconds=86400" />
 
 <br/>
 
@@ -58,7 +58,6 @@
 <img src="https://streak-stats.demolab.com/?user=Deepak-codes-ai&theme=radical&hide_border=true" />
 
 </div>
-
 
 ---
 
